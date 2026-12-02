@@ -15,7 +15,8 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "day1": "nodemon --exec node src/day1.ts"
+    "day1": "nodemon --exec node src/day1.ts",
+    "day2": "nodemon --exec node src/day2.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
