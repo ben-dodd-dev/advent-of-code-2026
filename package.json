@@ -17,7 +17,8 @@
   "scripts": {
     "day1": "nodemon --exec node src/day1.ts",
     "day2": "nodemon --exec node src/day2.ts",
-    "day3": "nodemon --exec node src/day3.ts"
+    "day3": "nodemon --exec node src/day3.ts",
+    "day4": "nodemon --exec node src/day4.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
